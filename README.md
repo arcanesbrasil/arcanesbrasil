@@ -1,16 +1,30 @@
-## Hi there 👋
+# Luiz Henrique Couto
 
-<!--
-**arcanesbrasil/arcanesbrasil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer focused on **systems, architecture and AI**.
 
-Here are some ideas to get you started:
+Founder of **Nyveon** and creator of **Arcane**, a technical lab for experiments, projects and deep learning in technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+### Arcane
+Engineering lab for systems, experiments and technical projects.
+
+### Nyveon
+AI infrastructure for business operations.
+
+## Interests
+
+- Software Engineering
+- System Architecture
+- Artificial Intelligence
+- Web Development
+- Experimental Projects
+
+## Tech Stack
+
+React • TypeScript • Node.js • Next.js • Linux
+
+## Contact
+
+🌐 https://arcaneclub.com.br  
+📧 hello@arcaneclub.com.br
